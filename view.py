@@ -1,0 +1,2 @@
+home ="Abuja"
+print(home)
